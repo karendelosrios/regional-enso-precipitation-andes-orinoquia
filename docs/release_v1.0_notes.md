@@ -1,1 +1,0 @@
-This release corresponds to the reproducibility package accompanying the accepted Hydrology manuscript hydrology-4350120, Regional hydroclimatic sensitivity of monthly precipitation anomalies to ENSO in the Colombian Andes and Orinoquia.

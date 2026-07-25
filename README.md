@@ -61,7 +61,7 @@ Large raw NetCDF files are not redistributed. Restricted IDEAM station products 
 
 ## Supplementary Materials
 
-The package includes Supplementary Figures S1--S16 in `figures/supplementary/` and Supplementary Tables S1--S20 in `tables/supplementary/`. See `docs/supplementary_materials_list.md` for the full list.
+The package includes Supplementary Figures S1--S16 in `figures/supplementary/` and Supplementary Tables S1--S20 in `tables/supplementary/`.
 
 ## Citing This Repository
 
