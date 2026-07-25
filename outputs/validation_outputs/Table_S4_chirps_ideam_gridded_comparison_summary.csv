@@ -1,2 +1,0 @@
-comparison_source,period_start,period_end,n_months,valid_pixels_corr,mean_pixel_pearson_r,mean_pixel_rmse_mm_month,mean_pixel_bias_ideam_minus_chirps_mm_month,chirps_reconstruction,independence_note
-IDEAM gridded reference,1981-01-01,2023-12-01,516,20028,0.8854350918473655,58.075564945249305,19.686368705207585,precip_anomaly * precip_std + precip_mean,Comparison/evaluation only; strict independence from CHIRPS calibration sources is not assumed.
