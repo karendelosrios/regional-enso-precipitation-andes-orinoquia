@@ -19,3 +19,5 @@ The following file classes are intentionally excluded from the public repository
 | `tmp/**` | temporary rendering and build products |
 | `manuscript/**/*.aux` | LaTeX build artifact |
 | `manuscript/**/*.log` | LaTeX build artifact |
+| `figures/**` | final manuscript figure products are not redistributed in the results-only package |
+| `tables/**` | paper-facing table folders are replaced by analysis-oriented outputs |

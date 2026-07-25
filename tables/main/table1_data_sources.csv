@@ -1,7 +1,0 @@
-Source,Variable,Spatial_resolution,Temporal_resolution,Period,Use,Limitations
-CHIRPS v2.0,Monthly precipitation,0.05 deg (~5.5 km),Monthly,1981-Feb. 2026,"Anomalies, climatology, spatial composites",Potential bias in complex mountain terrain
-ONI (NOAA),Oceanic Nino Index,N/A (regional index),Monthly (3-month running mean),1950-present,"ENSO classification, lagged associations",Does not represent the full diversity of ENSO events
-ERA5 (ECMWF),"Temperature, humidity, wind, pressure",0.25 deg (~28 km),Monthly,1981-Feb. 2026,Atmospheric predictors,"Coarse resolution, regional averages"
-IDEAM merged product,Monthly gridded station-satellite precipitation,0.1 deg gridded,Monthly,1981-2023,Gridded reference for CHIRPS comparison,Not raw point-station observations
-SRTM / Copernicus DEM,"Elevation, slope, roughness",30 m (GLO-30),Static,N/A,Physiographic context,Time-invariant
-IGAC departmental boundaries,Colombian departments,"1:100,000",Static,2022,Regional masking,Administrative rather than climatic boundaries

@@ -1,0 +1,14 @@
+Variable,ERA5 parameter name,Level,Units,ERA5 dataset,Period,Use in manuscript
+2m temperature,2m_temperature,Surface,K,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+2m dewpoint temperature,2m_dewpoint_temperature,Surface,K,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+Specific humidity,derived from dewpoint + pressure,Surface,kg/kg,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+10m zonal wind,10m_u_component_of_wind,Surface,m/s,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+10m meridional wind,10m_v_component_of_wind,Surface,m/s,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+Surface pressure,surface_pressure,Surface,Pa,reanalysis-era5-single-levels-monthly-means,1981-2026,Atmospheric covariate for diagnostic models
+Specific humidity 850hPa,specific_humidity,850 hPa,kg/kg,reanalysis-era5-pressure-levels-monthly-means,1981-2023,Moisture flux convergence diagnostics
+Zonal wind 850hPa,u_component_of_wind,850 hPa,m/s,reanalysis-era5-pressure-levels-monthly-means,1981-2023,Circulation diagnostics + MFC
+Meridional wind 850hPa,v_component_of_wind,850 hPa,m/s,reanalysis-era5-pressure-levels-monthly-means,1981-2023,Circulation diagnostics + MFC
+Vertical velocity 500hPa,vertical_velocity,500 hPa,Pa/s,reanalysis-era5-pressure-levels-monthly-means,1981-2023,Vertical motion diagnostics
+CAPE,convective_available_potential_energy,Surface,J/kg,reanalysis-era5-single-levels-monthly-means,1981-2020,Convective stability diagnostics
+TCWV,total_column_water_vapour,Column-integrated,kg/m2,reanalysis-era5-single-levels-monthly-means,1981-2025,Column moisture diagnostics
+Moisture flux convergence 850hPa,derived from q*u + q*v at 850hPa,850 hPa,s-1,Computed from ERA5 pressure levels,1981-2023,Single-level moisture convergence diagnostics

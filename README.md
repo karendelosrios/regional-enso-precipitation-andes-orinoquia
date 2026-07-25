@@ -1,6 +1,6 @@
 # Regional hydroclimatic sensitivity of monthly precipitation anomalies to ENSO in the Colombian Andes and Orinoquia
 
-This repository is the public reproducibility package for the manuscript:
+This repository is the public results-reproducibility package for the manuscript:
 
 **Regional hydroclimatic sensitivity of monthly precipitation anomalies to ENSO in the Colombian Andes and Orinoquia**  
 Journal: *Hydrology*  
@@ -40,7 +40,7 @@ Place external raw datasets in the expected local folders described in `data/REA
 python scripts/01_data_preprocessing/run_article_pipeline.py article_1_hydroclimate --force
 ```
 
-Final figures, tables, and supplementary materials can be regenerated with the scripts in `scripts/07_figures_tables/`.
+Analysis-ready result files are provided in `outputs/`. Paper-facing figure and table folders are intentionally excluded so the repository focuses on reproducing and checking scientific results rather than rebuilding the manuscript layout.
 
 ## Software Dependencies
 
@@ -59,9 +59,9 @@ Core dependencies are listed in `requirements.txt`. The workflow uses Python pac
 
 Large raw NetCDF files are not redistributed. Restricted IDEAM station products are not redistributed. Selected derived regional datasets are provided only when redistribution is allowed. This repository contains selected derived products and analysis scripts; it does not replace official data repositories.
 
-## Supplementary Materials
+## Results Outputs
 
-The package includes Supplementary Figures S1--S16 in `figures/supplementary/` and Supplementary Tables S1--S20 in `tables/supplementary/`.
+The package includes CSV outputs grouped by analysis domain, including CHIRPS--IDEAM validation, ENSO lag analysis, temporal model metrics, residual diagnostics, explainability summaries, atmospheric diagnostics, spatial-topography outputs, and exploratory diagnostics.
 
 ## Citing This Repository
 
