@@ -1,0 +1,34 @@
+# Raw, restricted, or large data
+data/raw/
+data/processed/
+*.nc
+*.tif
+*.tiff
+*.npy
+*.zip
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+token.*
+
+# Python and local execution
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Temporary and manuscript build outputs
+tmp/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz

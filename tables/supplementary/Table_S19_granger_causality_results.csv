@@ -1,0 +1,11 @@
+region,predictor,direction,granger_best_lag,granger_p_value,granger_significant,ccm_convergence,ccm_rho_max
+Andes,oni,oni -> Andes,1,0.0,True,no,-0.3159
+Andes,mei,mei -> Andes,1,0.0,True,no,-0.2453
+Andes,soi,soi -> Andes,1,0.0,True,no,0.4075
+Andes,nino4,nino4 -> Andes,1,0.0,True,no,-0.3597
+Andes,amo,amo -> Andes,1,0.0051,True,yes,0.0715
+Orinoquia,oni,oni -> Orinoquia,1,0.0135,True,yes,-0.0499
+Orinoquia,mei,mei -> Orinoquia,1,0.0876,False,no,-0.0429
+Orinoquia,soi,soi -> Orinoquia,3,0.2443,False,yes,0.1475
+Orinoquia,nino4,nino4 -> Orinoquia,1,0.0049,True,no,-0.0171
+Orinoquia,amo,amo -> Orinoquia,5,0.2019,False,yes,0.0123

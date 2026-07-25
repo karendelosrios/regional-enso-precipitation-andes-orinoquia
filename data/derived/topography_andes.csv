@@ -1,0 +1,2 @@
+region,mean_elev_m,std_elev_m,min_elev_m,max_elev_m,area_km2,mean_slope_deg,std_slope_deg,n_pixels,res_m
+andes,1400.5,1073.0,-0.1,5353.2,303200,11.36,9.04,4989964,246

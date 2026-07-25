@@ -1,0 +1,3 @@
+Region,Pixeles_CHIRPS,Precip_media_anual_mm,Elevacion_media_m,Pendiente_media_deg,Rango_estacional_mm_mes,Anomalia_std,Fuente
+Andes,9824,2537,1385,10.7,237.8,0.72,spatial_topography_summary_by_region.csv; CHIRPS grid-cell count recomputed from 0.05-degree anomaly grid
+Orinoquia,8256,2620,268,1.8,358.0,0.71,spatial_topography_summary_by_region.csv; CHIRPS grid-cell count recomputed from 0.05-degree anomaly grid

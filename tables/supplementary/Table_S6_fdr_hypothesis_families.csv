@@ -1,0 +1,5 @@
+hypothesis_family,definition,index
+oni_annual,region x lag,oni
+oni_seasonal,region x season x lag,oni
+nino34_annual,region x lag,nino34
+nino34_seasonal,region x season x lag,nino34

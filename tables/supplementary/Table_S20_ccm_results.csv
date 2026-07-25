@@ -1,0 +1,11 @@
+region,predictor,ccm_convergence,ccm_rho_max
+Andes,oni,no,-0.3159
+Andes,mei,no,-0.2453
+Andes,soi,no,0.4075
+Andes,nino4,no,-0.3597
+Andes,amo,yes,0.0715
+Orinoquia,oni,yes,-0.0499
+Orinoquia,mei,no,-0.0429
+Orinoquia,soi,yes,0.1475
+Orinoquia,nino4,no,-0.0171
+Orinoquia,amo,yes,0.0123

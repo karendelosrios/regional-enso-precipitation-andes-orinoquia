@@ -1,0 +1,5 @@
+region,predictor_set,n_residuals,ljung_box_Q,ljung_box_p,ljung_box_significant_005,durbin_watson,dw_autocorrelation,breusch_pagan_LM,breusch_pagan_p,bp_heteroscedastic,jarque_bera,jarque_bera_p,jb_non_normal,ramsey_reset_F,ramsey_reset_p,reset_misspecification
+Andes,ONI-only,182,15.56,0.2125,False,1.7005,False,8.85,0.2634,False,48.52,0.0,True,17.7018,0.0,True
+Andes,Multi-index,182,22.54,0.0319,True,1.7668,False,29.89,0.0272,True,22.07,0.0,True,54.3623,0.0,True
+Orinoquia,ONI-only,182,21.29,0.0463,True,1.8565,False,7.33,0.3952,False,39.38,0.0,True,25.5057,0.0,True
+Orinoquia,Multi-index,182,15.4,0.2205,False,1.7288,False,31.15,0.0192,True,33.61,0.0,True,29.2302,0.0,True

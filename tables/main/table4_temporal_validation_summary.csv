@@ -1,0 +1,9 @@
+﻿region,predictor_set,selected_model,R2,RMSE,MAE,Pearson,Spearman,n_features,n_train,n_test,predictor_set_label
+Andes,baseline,ZeroBaseline,-0.002,0.835,0.644,,,0,360,182,Mean baseline
+Andes,oni_only,ElasticNet,0.137,0.775,0.598,0.399,0.438,7,360,182,ONI only
+Andes,oni_era5,Ridge,0.361,0.667,0.500,0.624,0.652,14,360,182,ONI + ERA5
+Andes,multi_index,Ridge,0.462,0.612,0.444,0.709,0.723,70,360,182,Climate indices + ERA5
+Orinoquia,baseline,ZeroBaseline,0.000,0.800,0.615,,,0,360,182,Mean baseline
+Orinoquia,oni_only,LinearRegression,0.010,0.796,0.615,0.108,0.062,7,360,182,ONI only
+Orinoquia,oni_era5,Ridge,0.047,0.781,0.583,0.220,0.231,14,360,182,ONI + ERA5
+Orinoquia,multi_index,Ridge,0.134,0.745,0.569,0.398,0.371,70,360,182,Climate indices + ERA5

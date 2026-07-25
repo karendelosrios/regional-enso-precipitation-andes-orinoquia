@@ -1,0 +1,2 @@
+region,mean_elev_m,std_elev_m,min_elev_m,max_elev_m,area_km2,mean_slope_deg,std_slope_deg,n_pixels,res_m
+orinoquia,273.5,452.2,0.0,5097.5,254839,1.84,4.68,4188448,247
